@@ -1037,6 +1037,25 @@ body.is-loaded .hero-portrait {
   max-width: none;
 }
 
+/* His own drawings, cropped from the project deck ------------------------- */
+
+.fig--slide .fig-body {
+  padding: 0;
+  background: #10192e;
+}
+
+.fig--slide .fig-shot {
+  border: 0;
+  border-radius: 0;
+  background: #10192e;
+}
+
+.fig--slide .fig-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Diagram ink (shared by every SVG figure) ------------------------------- */
 
 .d-node {
@@ -1345,6 +1364,48 @@ body.is-loaded .hero-portrait {
   font-size: 0.88rem;
   line-height: 1.6;
   color: var(--muted);
+}
+
+/* Each improvement with the drawing that came with it -------------------- */
+
+.steps {
+  display: grid;
+  gap: clamp(2.25rem, 4vw, 3.25rem);
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  column-gap: clamp(0.5rem, 1.5vw, 1rem);
+  align-items: start;
+}
+
+.step::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  padding-top: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.step .change-title,
+.step .change-text {
+  grid-column: 2;
+}
+
+.step .change-text {
+  max-width: 68ch;
+}
+
+.step .fig {
+  grid-column: 1 / -1;
+  margin-top: clamp(1rem, 2.5vw, 1.5rem);
 }
 
 /* Education -------------------------------------------------------------- */
@@ -1900,6 +1961,15 @@ body.is-loaded .hero-portrait {
 
   .d-kicker {
     font-size: 12px;
+  }
+
+  .fig--slide .fig-shot img {
+    width: 1080px;
+    max-width: none;
+  }
+
+  .step {
+    grid-template-columns: 1.9rem minmax(0, 1fr);
   }
 }
 
