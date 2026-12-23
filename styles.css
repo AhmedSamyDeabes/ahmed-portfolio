@@ -1782,6 +1782,10 @@ body.is-loaded .hero-portrait {
     display: inline;
   }
 
+  .fig--shot .fig-kind-text {
+    display: none;
+  }
+
   .glance-row {
     grid-template-columns: 1fr;
     gap: 0.35rem;
