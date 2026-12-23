@@ -14,12 +14,39 @@
     body.classList.add("is-loaded");
   });
 
-  /* Progress bar, sticky nav, active section ---------------------------- */
-  var bar = document.querySelector(".progress-bar");
-  var nav = document.getElementById("nav");
+  /* Mobile menu --------------------------------------------------------- */
+  var toggle = document.getElementById("nav-toggle");
   var links = Array.prototype.slice.call(
     document.querySelectorAll("[data-nav]")
   );
+
+  function closeMenu() {
+    body.classList.remove("nav-open");
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open menu");
+    }
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var open = body.classList.toggle("nav-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+  }
+
+  links.forEach(function (link) {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") closeMenu();
+  });
+
+  /* Progress bar, sticky nav, active section ---------------------------- */
+  var bar = document.querySelector(".progress-bar");
+  var nav = document.getElementById("nav");
   var sections = links
     .map(function (l) {
       return document.getElementById(l.getAttribute("data-nav"));
@@ -35,7 +62,7 @@
       var p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
       bar.style.transform = "scaleX(" + p.toFixed(4) + ")";
     }
-    if (nav) nav.classList.toggle("is-stuck", y > 32);
+    if (nav) nav.classList.toggle("is-stuck", y > 40);
 
     var probe = y + window.innerHeight * 0.32;
     var current = "";
@@ -61,11 +88,16 @@
     },
     { passive: true }
   );
-  window.addEventListener("resize", onScroll);
+  window.addEventListener("resize", function () {
+    closeMenu();
+    onScroll();
+  });
   onScroll();
 
   /* Scroll reveals ------------------------------------------------------ */
-  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  var reveals = Array.prototype.slice.call(
+    document.querySelectorAll(".reveal")
+  );
 
   if (!reduce && "IntersectionObserver" in window) {
     var revealer = new IntersectionObserver(
@@ -77,20 +109,17 @@
           }
         });
       },
-      { rootMargin: "0px 0px -10% 0px", threshold: 0.06 }
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.05 }
     );
 
     reveals.forEach(function (el) {
       var siblings = el.parentNode
-        ? Array.prototype.filter.call(
-            el.parentNode.children,
-            function (c) {
-              return c.classList && c.classList.contains("reveal");
-            }
-          )
+        ? Array.prototype.filter.call(el.parentNode.children, function (c) {
+            return c.classList && c.classList.contains("reveal");
+          })
         : [];
       var i = siblings.indexOf(el);
-      el.style.setProperty("--d", (i > 0 ? i * 90 : 0) + "ms");
+      el.style.setProperty("--d", (i > 0 ? i * 80 : 0) + "ms");
       revealer.observe(el);
     });
   } else {
@@ -111,7 +140,7 @@
       return;
     }
     var start = null;
-    var duration = 1400;
+    var duration = 1300;
     function step(now) {
       if (start === null) start = now;
       var k = Math.min(1, (now - start) / duration);
@@ -133,7 +162,7 @@
   }
 
   if (chart) {
-    if ("IntersectionObserver" in window) {
+    if ("IntersectionObserver" in window && !reduce) {
       var chartObs = new IntersectionObserver(
         function (entries) {
           entries.forEach(function (entry) {
@@ -143,31 +172,11 @@
             }
           });
         },
-        { threshold: 0.3 }
+        { threshold: 0.25 }
       );
       chartObs.observe(chart);
     } else {
       runChart();
     }
-  }
-
-  /* Projects: soft highlight that follows the pointer ------------------- */
-  if (window.matchMedia && window.matchMedia("(hover: hover)").matches) {
-    Array.prototype.forEach.call(
-      document.querySelectorAll("[data-project]"),
-      function (card) {
-        card.addEventListener("pointermove", function (ev) {
-          var r = card.getBoundingClientRect();
-          card.style.setProperty(
-            "--mx",
-            (((ev.clientX - r.left) / r.width) * 100).toFixed(1) + "%"
-          );
-          card.style.setProperty(
-            "--my",
-            (((ev.clientY - r.top) / r.height) * 100).toFixed(1) + "%"
-          );
-        });
-      }
-    );
   }
 })();

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ahmed Samy Mohamed — Production Engineer</title>
 <meta name="description" content="Ahmed Samy Mohamed, production engineer in plastic injection molding. Line balancing, cycle time and OEE, and the two projects built on the factory floor: a welding line capacity improvement and a scan station that replaced an Excel sheet.">
-<meta name="theme-color" content="#fcfbf8">
+<meta name="theme-color" content="#060606">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Ahmed Samy Mohamed — Production Engineer">
@@ -14,217 +14,254 @@
 <meta property="og:locale" content="en">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script src="site.js" defer></script>
 </head>
 <body>
-<div class="grid-bg" aria-hidden="true"></div>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"><span class="progress-bar"></span></div>
 
 <nav class="nav" id="nav" aria-label="Sections">
   <div class="nav-inner">
-    <a class="nav-name" href="#top">Ahmed Samy Mohamed</a>
-    <ul class="nav-links">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">AS</span>
+      <span class="brand-text"><b>Ahmed Samy</b><i>Production Engineer</i></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#summary" data-nav="summary">Summary</a></li>
       <li><a href="#experience" data-nav="experience">Experience</a></li>
       <li><a href="#projects" data-nav="projects">Projects</a></li>
       <li><a href="#education" data-nav="education">Education</a></li>
+      <li><a href="#skills" data-nav="skills">Skills</a></li>
       <li><a href="#contact" data-nav="contact">Contact</a></li>
     </ul>
-    <a class="nav-cv" href="Ahmed-Samy-Mohamed-CV.pdf" download>CV<span aria-hidden="true"> ↓</span></a>
+    <div class="nav-right">
+      <a class="nav-cv" href="Ahmed-Samy-Mohamed-CV.pdf" download>CV<span aria-hidden="true">&nbsp;↓</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
 </nav>
 
 <header class="hero" id="top">
-  <div class="shell hero-inner">
-    <p class="eyebrow hero-line"><span class="tick" aria-hidden="true"></span>Cairo, Egypt</p>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow hero-line"><span class="dot" aria-hidden="true"></span>Cairo, Egypt</p>
 
-    <h1 class="hero-name">
-      <span class="mask"><span class="mask-in">Ahmed Samy</span></span>
-      <span class="mask"><span class="mask-in">Mohamed</span></span>
-    </h1>
+      <h1 class="hero-name">
+        <span class="mask"><span class="mask-in">Ahmed Samy</span></span>
+        <span class="mask"><span class="mask-in">Mohamed</span></span>
+      </h1>
 
-    <div class="hero-body">
-      <div class="hero-copy hero-line">
-        <p class="hero-role">Production Engineer <span class="role-sep">·</span> Plastic Injection Molding</p>
-        <p class="hero-lede">Line balancing, cycle time and OEE on injection and assembly lines, and the tools the line runs on.</p>
-      </div>
+      <p class="hero-role hero-line">Production Engineer<span class="sep">·</span>Plastic Injection Molding</p>
+
+      <p class="hero-lede hero-line">Line balancing, cycle time and OEE on injection and assembly lines, and the two projects that came out of the factory floor.</p>
+
       <div class="hero-actions hero-line">
-        <a class="btn btn-mail" href="mailto:a7mdsamy1907@gmail.com">a7mdsamy1907@gmail.com</a>
+        <a class="btn btn-solid" href="mailto:a7mdsamy1907@gmail.com">a7mdsamy1907@gmail.com</a>
         <a class="btn btn-ghost" href="Ahmed-Samy-Mohamed-CV.pdf" download>Download CV<span class="btn-meta">PDF</span></a>
       </div>
+
+      <ul class="hero-stats hero-line">
+        <li><b>80 → 120</b><span>UPH on the welding line</span></li>
+        <li><b>+50%</b><span>capacity, same line</span></li>
+        <li><b>4 → 3</b><span>operators a shift</span></li>
+      </ul>
     </div>
-  </div>
 
-  <div class="hero-foot shell hero-line">
-    <span class="hero-stat"><b>80 → 120</b> UPH on the welding line</span>
-    <span class="hero-stat"><b>4 → 3</b> operators a shift</span>
-    <span class="hero-stat"><b>+50%</b> capacity</span>
+    <figure class="hero-portrait hero-line">
+      <img src="img/portrait.jpg" srcset="img/portrait-760.jpg 760w, img/portrait.jpg 1400w" sizes="(max-width: 900px) 100vw, 46vw" width="1400" height="1400" alt="Ahmed Samy Mohamed" fetchpriority="high" decoding="async">
+    </figure>
   </div>
-
-  <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
 </header>
 
 <main id="main">
 
   <section class="section" id="summary">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">01</span>
-        <h2 class="section-title">Summary</h2>
-      </div>
-      <div class="section-body">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">01</span>Summary</p>
+        <h2 class="sec-title">What I do on the floor</h2>
+      </header>
+
+      <div class="sec-body">
         <p class="lede reveal">Production Engineer with hands-on experience in plastic injection molding: managing production processes, improving cycle time, reducing scrap and stabilizing operations using Lean and Six Sigma tools. Proven ability to solve day-to-day production issues and support continuous improvement initiatives.</p>
+
+        <ul class="focus">
+          <li class="reveal">
+            <b>Line balancing</b>
+            <span>Time studies, cycle time, takt and UPH, and moving work between stations until the line stops waiting.</span>
+          </li>
+          <li class="reveal">
+            <b>OEE</b>
+            <span>Availability, performance and quality losses tracked hourly on injection and assembly lines.</span>
+          </li>
+          <li class="reveal">
+            <b>Lean &amp; Six Sigma</b>
+            <span>5S, Kaizen and DMAIC, with 5 Whys and fishbone to find the real cause before touching the line.</span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section class="section" id="experience">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Experience</h2>
-      </div>
-      <div class="section-body">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">02</span>Experience</p>
+        <h2 class="sec-title">Where I have worked</h2>
+      </header>
 
+      <div class="sec-body">
         <article class="entry reveal">
-          <header class="entry-head">
+          <div class="entry-when"><span>Feb 2026 — Present</span><span class="entry-now">Current</span></div>
+          <div class="entry-main">
             <h3 class="entry-title">Production Engineer</h3>
-            <p class="entry-when">February 2026 — Present</p>
-          </header>
-          <p class="entry-org">LG Electronics Group<span class="sep">·</span>10th of Ramadan City</p>
-          <ul class="entry-points">
-            <li>Manage and optimize daily production planning while ensuring assembly lines consistently meet production targets.</li>
-            <li>Apply line balancing and time management techniques to improve manpower efficiency and eliminate bottlenecks.</li>
-            <li>Improve OEE performance by monitoring production KPIs such as UPH and UPPH and identifying optimization opportunities.</li>
-            <li>Implement Lean Manufacturing practices (5S, Kaizen) to enhance operational efficiency and minimize waste.</li>
-            <li>Collaborate with cross-functional teams to resolve production issues and ensure smooth manufacturing operations.</li>
-          </ul>
+            <p class="entry-org">LG Electronics Group<span class="sep">·</span>10th of Ramadan City</p>
+            <ul class="entry-points">
+              <li>Manage and optimize daily production planning while ensuring assembly lines consistently meet production targets.</li>
+              <li>Apply line balancing and time management techniques to improve manpower efficiency and eliminate bottlenecks.</li>
+              <li>Improve OEE performance by monitoring production KPIs such as UPH and UPPH and identifying optimization opportunities.</li>
+              <li>Implement Lean Manufacturing practices (5S, Kaizen) to enhance operational efficiency and minimize waste.</li>
+              <li>Collaborate with cross-functional teams to resolve production issues and ensure smooth manufacturing operations.</li>
+            </ul>
+          </div>
         </article>
 
         <article class="entry reveal">
-          <header class="entry-head">
+          <div class="entry-when"><span>Jan 2023 — Feb 2026</span></div>
+          <div class="entry-main">
             <h3 class="entry-title">Production Engineer</h3>
-            <p class="entry-when">January 2023 — February 2026</p>
-          </header>
-          <p class="entry-org">Elaraby Group<span class="sep">·</span>Quesna</p>
-          <ul class="entry-points">
-            <li>Optimized mold injection processes to ensure stable production and eliminate non-conformances.</li>
-            <li>Applied Lean Manufacturing tools (5S, Kaizen) to improve shop floor efficiency and reduce material waste.</li>
-            <li>Utilized Six Sigma (DMAIC) methodology to reduce defects and enhance process stability.</li>
-            <li>Conducted root cause analysis (5 Whys, Fishbone) to identify and eliminate recurring production issues.</li>
-            <li>Reduced downtime, scrap and rework through effective process troubleshooting and continuous improvement initiatives.</li>
-            <li>Analyzed production data (rejection rates, downtime, machine performance) to improve OEE and optimize cycle time.</li>
-          </ul>
+            <p class="entry-org">Elaraby Group<span class="sep">·</span>Quesna</p>
+            <ul class="entry-points">
+              <li>Optimized mold injection processes to ensure stable production and eliminate non-conformances.</li>
+              <li>Applied Lean Manufacturing tools (5S, Kaizen) to improve shop floor efficiency and reduce material waste.</li>
+              <li>Utilized Six Sigma (DMAIC) methodology to reduce defects and enhance process stability.</li>
+              <li>Conducted root cause analysis (5 Whys, Fishbone) to identify and eliminate recurring production issues.</li>
+              <li>Reduced downtime, scrap and rework through effective process troubleshooting and continuous improvement initiatives.</li>
+              <li>Analyzed production data (rejection rates, downtime, machine performance) to improve OEE and optimize cycle time.</li>
+            </ul>
+          </div>
         </article>
-
       </div>
     </div>
   </section>
 
-  <section class="section" id="projects">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Projects</h2>
-      </div>
+  <section class="section section--projects" id="projects">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">03</span>Projects</p>
+        <h2 class="sec-title">Two projects, and what changed</h2>
+        <p class="sec-lede">Each one states the problem, what I changed, and the number that moved.</p>
+      </header>
 
-      <div class="section-body">
+      <div class="sec-body">
 
         <article class="project reveal" data-project>
-          <header class="project-top">
-            <div class="project-kicker">
-              <span class="project-index">Project 01</span>
-              <span class="project-meta">Bottleneck elimination &middot; line rebalancing</span>
-            </div>
-            <h3 class="project-title">Welding Line Capacity Improvement</h3>
-            <p class="project-lede">Raising a welding line&#8217;s output by removing the assembly step that capped it, instead of adding people or running the machines harder.</p>
+          <header class="proj-head">
+            <p class="proj-index">Project 01</p>
+            <h3 class="proj-title">Welding Line Capacity Improvement</h3>
+            <ul class="chips">
+              <li>Bottleneck elimination</li>
+              <li>Line rebalancing</li>
+            </ul>
+            <p class="proj-lede">Raising a welding line&#8217;s output by removing the assembly step that capped it, instead of adding people or running the machines harder.</p>
           </header>
 
-          <figure class="fig fig--wide fig--pair reveal">
+          <dl class="glance">
+            <div class="glance-row"><dt>Scope</dt><dd>The welding line end to end: welding, water-leakage test, and the assembly and packing that sat behind them.</dd></div>
+            <div class="glance-row"><dt>Role</dt><dd>Bottleneck analysis, line rebalancing and operator allocation.</dd></div>
+            <div class="glance-row"><dt>Result</dt><dd><b>80 → 120 UPH</b>, +50% capacity, three operators a shift instead of four.</dd></div>
+          </dl>
+
+          <figure class="fig fig--pair reveal">
             <div class="fig-head">
-              <span class="fig-num">Fig. 01</span>
-              <span class="fig-title">The line, before and after</span>
+              <span>Fig. 01 &middot; line.before → line.after</span>
+              <span class="fig-kind">schematic</span>
             </div>
-            <div class="fig-pair">
-              <div class="panel">
-                <svg viewBox="0 0 480 436" role="img" aria-labelledby="f1a">
-                  <title id="f1a">Before: welding, water leakage test, and assembly with packing all sit on the welding line, with stock between every stage.</title>
-                  <text class="d-kicker" x="0" y="12">Before</text>
-                  <text class="d-kicker d-end" x="480" y="12" text-anchor="end">4 operators a shift</text>
+            <div class="fig-body">
+              <div class="fig-pair">
+                <div class="panel">
+    <svg viewBox="0 0 480 436" role="img" aria-labelledby="f1a">
+                      <title id="f1a">Before: welding, water leakage test, and assembly with packing all sit on the welding line, with stock between every stage.</title>
+                      <text class="d-kicker" x="0" y="12">Before</text>
+                      <text class="d-kicker d-end" x="480" y="12" text-anchor="end">4 operators a shift</text>
 
-                  <rect class="d-node d-node--ghost" x="0" y="26" width="480" height="46"/>
-                  <text class="d-label" x="16" y="54">Injection machines</text>
-                  <text class="d-note d-end" x="464" y="54" text-anchor="end">stock between stages</text>
+                      <rect class="d-node d-node--ghost" x="0" y="26" width="480" height="46"/>
+                      <text class="d-label" x="16" y="54">Injection machines</text>
+                      <text class="d-note d-end" x="464" y="54" text-anchor="end">stock between stages</text>
 
-                  <path class="d-flow" d="M240 74 V96"/><path class="d-head" d="M240 104 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 74 V96"/><path class="d-head" d="M240 104 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node" x="0" y="104" width="480" height="58"/>
-                  <text class="d-label" x="16" y="130">Welding</text>
-                  <text class="d-value" x="16" y="150">2 operators &middot; 25 s cycle</text>
+                      <rect class="d-node" x="0" y="104" width="480" height="58"/>
+                      <text class="d-label" x="16" y="130">Welding</text>
+                      <text class="d-value" x="16" y="150">2 operators &middot; 25 s cycle</text>
 
-                  <path class="d-flow" d="M240 164 V186"/><path class="d-head" d="M240 194 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 164 V186"/><path class="d-head" d="M240 194 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node" x="0" y="194" width="480" height="58"/>
-                  <text class="d-label" x="16" y="220">Water leakage test</text>
-                  <text class="d-value" x="16" y="240">1 operator &middot; 90 s per 2 units</text>
+                      <rect class="d-node" x="0" y="194" width="480" height="58"/>
+                      <text class="d-label" x="16" y="220">Water leakage test</text>
+                      <text class="d-value" x="16" y="240">1 operator &middot; 90 s per 2 units</text>
 
-                  <path class="d-flow" d="M240 254 V276"/><path class="d-head" d="M240 284 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 254 V276"/><path class="d-head" d="M240 284 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node d-node--accent" x="0" y="284" width="480" height="74"/>
-                  <text class="d-label" x="16" y="310">Assembly + packing</text>
-                  <text class="d-value" x="16" y="330">1 operator &middot; 37 s</text>
-                  <text class="d-tag" x="16" y="349">&asymp;80&#8211;90 UPH &#8212; the ceiling</text>
+                      <rect class="d-node d-node--accent" x="0" y="284" width="480" height="74"/>
+                      <text class="d-label" x="16" y="310">Assembly + packing</text>
+                      <text class="d-value" x="16" y="330">1 operator &middot; 37 s</text>
+                      <text class="d-tag" x="16" y="349">&asymp;80&#8211;90 UPH &#8212; the ceiling</text>
 
-                  <path class="d-flow" d="M240 360 V382"/><path class="d-head" d="M240 390 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 360 V382"/><path class="d-head" d="M240 390 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node d-node--ghost" x="0" y="390" width="480" height="46"/>
-                  <text class="d-label" x="16" y="418">Dispenser line</text>
-                  <text class="d-note d-end" x="464" y="418" text-anchor="end">separate area</text>
-                </svg>
-              </div>
-              <div class="panel">
-                <svg viewBox="0 0 480 436" role="img" aria-labelledby="f1b">
-                  <title id="f1b">After: the welding line supplies two items to the dispenser line, where assembly and grease are performed online, and the welding line runs with three operators.</title>
-                  <text class="d-kicker" x="0" y="12">After</text>
-                  <text class="d-kicker d-end" x="480" y="12" text-anchor="end">3 operators a shift</text>
+                      <rect class="d-node d-node--ghost" x="0" y="390" width="480" height="46"/>
+                      <text class="d-label" x="16" y="418">Dispenser line</text>
+                      <text class="d-note d-end" x="464" y="418" text-anchor="end">separate area</text>
+                    </svg>
+                </div>
+                <div class="panel">
+    <svg viewBox="0 0 480 436" role="img" aria-labelledby="f1b">
+                      <title id="f1b">After: the welding line supplies two items to the dispenser line, where assembly and grease are performed online, and the welding line runs with three operators.</title>
+                      <text class="d-kicker" x="0" y="12">After</text>
+                      <text class="d-kicker d-end" x="480" y="12" text-anchor="end">3 operators a shift</text>
 
-                  <rect class="d-node d-node--ghost" x="0" y="26" width="480" height="46"/>
-                  <text class="d-label" x="16" y="54">Injection machines</text>
-                  <text class="d-note d-end" x="464" y="54" text-anchor="end">stock between stages</text>
+                      <rect class="d-node d-node--ghost" x="0" y="26" width="480" height="46"/>
+                      <text class="d-label" x="16" y="54">Injection machines</text>
+                      <text class="d-note d-end" x="464" y="54" text-anchor="end">stock between stages</text>
 
-                  <path class="d-flow" d="M240 74 V96"/><path class="d-head" d="M240 104 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 74 V96"/><path class="d-head" d="M240 104 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node" x="0" y="104" width="480" height="58"/>
-                  <text class="d-label" x="16" y="130">Welding</text>
-                  <text class="d-value" x="16" y="150">Op 1 &middot; 25 s cycle</text>
+                      <rect class="d-node" x="0" y="104" width="480" height="58"/>
+                      <text class="d-label" x="16" y="130">Welding</text>
+                      <text class="d-value" x="16" y="150">Op 1 &middot; 25 s cycle</text>
 
-                  <path class="d-flow" d="M240 164 V186"/><path class="d-head" d="M240 194 l-4.5 -8 h9 z"/>
+                      <path class="d-flow" d="M240 164 V186"/><path class="d-head" d="M240 194 l-4.5 -8 h9 z"/>
 
-                  <rect class="d-node" x="0" y="194" width="480" height="66"/>
-                  <text class="d-label" x="16" y="220">Water leakage test</text>
-                  <text class="d-value" x="16" y="240">Op 3 &middot; 90 s per 2 units</text>
-                  <text class="d-tag" x="16" y="256">grease no longer inside the cycle</text>
+                      <rect class="d-node" x="0" y="194" width="480" height="66"/>
+                      <text class="d-label" x="16" y="220">Water leakage test</text>
+                      <text class="d-value" x="16" y="240">Op 3 &middot; 90 s per 2 units</text>
+                      <text class="d-tag" x="16" y="256">grease no longer inside the cycle</text>
 
-                  <path class="d-flow" d="M240 262 V292"/><path class="d-head" d="M240 300 l-4.5 -8 h9 z"/>
-                  <text class="d-note" x="252" y="286">welded pair + third part</text>
+                      <path class="d-flow" d="M240 262 V292"/><path class="d-head" d="M240 300 l-4.5 -8 h9 z"/>
+                      <text class="d-note" x="252" y="286">welded pair + third part</text>
 
-                  <rect class="d-node d-node--accent" x="0" y="300" width="480" height="78"/>
-                  <text class="d-label" x="16" y="326">Dispenser line: assembly and grease</text>
-                  <text class="d-value" x="16" y="346">online, by the reallocated day and night operators</text>
-                  <text class="d-value" x="16" y="364">no separate packing step</text>
+                      <rect class="d-node d-node--accent" x="0" y="300" width="480" height="78"/>
+                      <text class="d-label" x="16" y="326">Dispenser line: assembly and grease</text>
+                      <text class="d-value" x="16" y="346">online, by the reallocated day and night operators</text>
+                      <text class="d-value" x="16" y="364">no separate packing step</text>
 
-                  <text class="d-note" x="0" y="402">Op 2 stays on the welding line: wiping every 5&#8211;6 pieces.</text>
-                  <text class="d-note" x="0" y="420">One cart holds about 1,500 pieces, a full shift.</text>
-                </svg>
+                      <text class="d-note" x="0" y="402">Op 2 stays on the welding line: wiping every 5&#8211;6 pieces.</text>
+                      <text class="d-note" x="0" y="420">One cart holds about 1,500 pieces, a full shift.</text>
+                    </svg>
+                </div>
               </div>
             </div>
             <figcaption>Before, four operators a shift and stock waiting between every stage. After, three: the welding line feeds two items to the dispenser line and no longer assembles or packs the finished unit.</figcaption>
           </figure>
 
-          <div class="project-grid">
-            <div class="project-text">
+          <div class="proj-grid">
+            <div class="proj-text">
               <h4 class="micro">How the line works</h4>
               <p>The parts are molded on injection machines, packed and set aside as stock. Two of them are later welded together, the weld is tested for water leaks, and the welded pair is joined with a third part coming off another machine and packed again. That assembled unit, the dispenser, then goes to a separate assembly line in another area, where hoses, valves and clamps are added. Each stage runs on its own with stock in between, so the slowest one sets the output for all of them.</p>
 
@@ -232,8 +269,8 @@
               <p>The step that joined the welded pair to the third part could not go faster than about 80&#8211;90 UPH, and it sat at the end of the welding line. Making welding or the leakage test faster could not raise the line&#8217;s output while that ceiling was still there. It had to be removed first.</p>
             </div>
 
-            <aside class="project-aside">
-              <dl class="specs specs--tight">
+            <aside class="proj-aside">
+              <dl class="specs">
                 <div><dt>Welding</dt><dd>25 s cycle time</dd></div>
                 <div><dt>Leakage test</dt><dd>90 s per 2 units</dd></div>
                 <div><dt>Assembly + packing</dt><dd>37 s, capped at about 80&#8211;90 UPH</dd></div>
@@ -250,62 +287,62 @@
             </aside>
           </div>
 
-          <figure class="fig fig--wide fig--ladder reveal" data-chart>
+          <figure class="fig fig--ladder reveal" data-chart>
             <div class="fig-head">
-              <span class="fig-num">Fig. 02</span>
-              <span class="fig-title">Three levers, 80 to 120 units per hour</span>
+              <span>Fig. 02 &middot; 80 → 100 → 120 uph</span>
+              <span class="fig-kind">measured</span>
             </div>
+            <div class="fig-body">
+              <div class="ladder">
+                <div class="lever lever--first">
+                  <span class="lever-id">Lever 01</span>
+                  <span class="lever-name">The assembly ceiling goes first</span>
+                  <span class="lever-note">The join that capped the line at about 80&#8211;90 UPH moved online to the dispenser line. Nothing else could raise output while it stayed.</span>
+                </div>
 
-            <div class="ladder">
-              <div class="lever lever--first">
-                <span class="lever-id">Lever 01</span>
-                <span class="lever-name">The assembly ceiling goes first</span>
-                <span class="lever-note">The join that capped the line at about 80&#8211;90 UPH moved online to the dispenser line. Nothing else could raise output while it stayed.</span>
-              </div>
+                <div class="rung">
+                  <div class="rung-num"><b data-count="80">80</b><i>UPH</i></div>
+                  <div class="rung-track"><span class="rung-fill" style="--w:66.6%"></span></div>
+                  <p class="rung-cap">Original capacity &middot; four operators a shift</p>
+                </div>
 
-              <div class="rung">
-                <div class="rung-num"><b data-count="80">80</b><i>UPH</i></div>
-                <div class="rung-track"><span class="rung-fill" style="--w:66.6%"></span></div>
-                <p class="rung-cap">Original capacity &middot; four operators a shift</p>
-              </div>
+                <div class="lever">
+                  <span class="lever-id">Lever 02</span>
+                  <span class="lever-name">Grease out of the leakage test</span>
+                  <span class="lever-note">&asymp;10 s moved to the dispenser operator, about 13 s saved per cycle.</span>
+                </div>
 
-              <div class="lever">
-                <span class="lever-id">Lever 02</span>
-                <span class="lever-name">Grease out of the leakage test</span>
-                <span class="lever-note">&asymp;10 s moved to the dispenser operator, about 13 s saved per cycle.</span>
-              </div>
+                <div class="rung">
+                  <div class="rung-num"><b data-count="100">100</b><i>UPH</i></div>
+                  <div class="rung-track"><span class="rung-fill" style="--w:83.3%"></span></div>
+                  <p class="rung-cap">After the grease step left the test</p>
+                </div>
 
-              <div class="rung">
-                <div class="rung-num"><b data-count="100">100</b><i>UPH</i></div>
-                <div class="rung-track"><span class="rung-fill" style="--w:83.3%"></span></div>
-                <p class="rung-cap">After the grease step left the test</p>
-              </div>
+                <div class="lever">
+                  <span class="lever-id">Lever 03</span>
+                  <span class="lever-name">Leakage test valve replaced</span>
+                  <span class="lever-note">The Mode 2 manual recovery went away with it, about 20 s saved per unit.</span>
+                </div>
 
-              <div class="lever">
-                <span class="lever-id">Lever 03</span>
-                <span class="lever-name">Leakage test valve replaced</span>
-                <span class="lever-note">The Mode 2 manual recovery went away with it, about 20 s saved per unit.</span>
-              </div>
+                <div class="rung">
+                  <div class="rung-num"><b data-count="120">120</b><i>UPH</i></div>
+                  <div class="rung-track"><span class="rung-fill" style="--w:100%"></span></div>
+                  <p class="rung-cap">Final capacity &middot; three operators a shift</p>
+                </div>
 
-              <div class="rung">
-                <div class="rung-num"><b data-count="120">120</b><i>UPH</i></div>
-                <div class="rung-track"><span class="rung-fill" style="--w:100%"></span></div>
-                <p class="rung-cap">Final capacity &middot; three operators a shift</p>
-              </div>
-
-              <div class="lever lever--last">
-                <span class="lever-id">Lever 04</span>
-                <span class="lever-name">Packing and handling reduced</span>
-                <span class="lever-note">Plate cleaning every 5&#8211;6 pieces instead of every piece, and one 1,500-piece cart per shift instead of 50-piece boxes.</span>
+                <div class="lever lever--last">
+                  <span class="lever-id">Lever 04</span>
+                  <span class="lever-name">Packing and handling reduced</span>
+                  <span class="lever-note">Plate cleaning every 5&#8211;6 pieces instead of every piece, and one 1,500-piece cart per shift instead of 50-piece boxes.</span>
+                </div>
               </div>
             </div>
-
             <figcaption><span class="accent">+50%</span> capacity, from 80 to 120 units per hour, with the night shift cancelled and Saturday overtime eliminated.</figcaption>
           </figure>
 
-          <div class="project-changes">
+          <div class="proj-changes">
             <h4 class="micro">What changed, step by step</h4>
-            <ol class="changes changes--grid">
+            <ol class="changes">
               <li>
                 <span class="change-title">Assembly moved onto the dispenser line</span>
                 <span class="change-text">The whole assembly operation left the welding line and was performed online on the dispenser assembly line. The welding line now supplies two items, the welded pair and the third part as it comes off the machine, and no longer assembles or packs the finished unit. Day and night assembly operators were reallocated to the dispenser side.</span>
@@ -327,113 +364,119 @@
         </article>
 
         <article class="project reveal" data-project>
-          <header class="project-top">
-            <div class="project-kicker">
-              <span class="project-index">Project 02</span>
-              <span class="project-meta">Line software &middot; quality control</span>
-            </div>
-            <h3 class="project-title">BC Scan Table</h3>
-            <p class="project-lede">A Windows desktop application for the assembly line: a worker scans the QR label on each back cover, and duplicate or wrong-model labels are rejected on the spot.</p>
+          <header class="proj-head">
+            <p class="proj-index">Project 02</p>
+            <h3 class="proj-title">BC Scan Table</h3>
+            <ul class="chips">
+              <li>Line software</li>
+              <li>Quality control</li>
+            </ul>
+            <p class="proj-lede">A Windows desktop application for the assembly line: a worker scans the QR label on each back cover, and duplicate or wrong-model labels are rejected on the spot.</p>
           </header>
 
-          <figure class="fig fig--wide reveal">
+          <dl class="glance">
+            <div class="glance-row"><dt>Scope</dt><dd>The scan station on the assembly line, replacing an Excel scan sheet.</dd></div>
+            <div class="glance-row"><dt>Role</dt><dd>Built the tool and put it into daily use on the line.</dd></div>
+            <div class="glance-row"><dt>Result</dt><dd><b>In daily use</b>: a duplicate or a wrong-model label stops at the panel and never reaches the pack.</dd></div>
+          </dl>
+
+          <figure class="fig reveal">
             <div class="fig-head">
-              <span class="fig-num">Fig. 03</span>
-              <span class="fig-title">What happens on one scan</span>
+              <span>Fig. 03 &middot; scan → check → count → export</span>
+              <span class="fig-kind">schematic</span>
             </div>
+            <div class="fig-body">
+              <div class="fig-svg fig-svg--h">
+    <svg viewBox="0 0 1200 430" role="img" aria-labelledby="f3h">
+                    <title id="f3h">Workflow: scan the QR label on the back cover, check for duplicates, check the model, mark the unit OK or NG, update the shift board, then export or read the manager dashboard.</title>
 
-            <div class="fig-svg fig-svg--h">
-              <svg viewBox="0 0 1200 430" role="img" aria-labelledby="f3h">
-                <title id="f3h">Workflow: scan the QR label on the back cover, check for duplicates, check the model, mark the unit OK or NG, update the shift board, then export or read the manager dashboard.</title>
+                    <rect class="d-node" x="0" y="40" width="340" height="110"/>
+                    <text class="d-label" x="24" y="86">Scan</text>
+                    <text class="d-value" x="24" y="114">QR label on the back cover</text>
 
-                <rect class="d-node" x="0" y="40" width="340" height="110"/>
-                <text class="d-label" x="24" y="86">Scan</text>
-                <text class="d-value" x="24" y="114">QR label on the back cover</text>
+                    <path class="d-flow" d="M346 95 H374"/><path class="d-head" d="M384 95 l-10 -5.5 v11 z"/>
 
-                <path class="d-flow" d="M346 95 H374"/><path class="d-head" d="M384 95 l-10 -5.5 v11 z"/>
+                    <rect class="d-node" x="384" y="40" width="340" height="110"/>
+                    <text class="d-label" x="408" y="86">Duplicate check</text>
+                    <text class="d-value" x="408" y="114">against every scan already logged</text>
 
-                <rect class="d-node" x="384" y="40" width="340" height="110"/>
-                <text class="d-label" x="408" y="86">Duplicate check</text>
-                <text class="d-value" x="408" y="114">against every scan already logged</text>
+                    <path class="d-flow" d="M730 95 H758"/><path class="d-head" d="M768 95 l-10 -5.5 v11 z"/>
 
-                <path class="d-flow" d="M730 95 H758"/><path class="d-head" d="M768 95 l-10 -5.5 v11 z"/>
+                    <rect class="d-node" x="768" y="40" width="340" height="110"/>
+                    <text class="d-label" x="792" y="86">Wrong-model check</text>
+                    <text class="d-value" x="792" y="114">model code must match the line</text>
 
-                <rect class="d-node" x="768" y="40" width="340" height="110"/>
-                <text class="d-label" x="792" y="86">Wrong-model check</text>
-                <text class="d-value" x="792" y="114">model code must match the line</text>
+                    <path class="d-flow" d="M938 156 V196 H170 V234"/><path class="d-head" d="M170 244 l-5.5 -10 h11 z"/>
 
-                <path class="d-flow" d="M938 156 V196 H170 V234"/><path class="d-head" d="M170 244 l-5.5 -10 h11 z"/>
+                    <rect class="d-node d-node--accent" x="0" y="244" width="340" height="110"/>
+                    <text class="d-label" x="24" y="290">OK / NG panel</text>
+                    <text class="d-tag" x="24" y="316">OK &#8212; counted and shown on the board</text>
+                    <text class="d-tag" x="24" y="336">NG &#8212; logged, flagged to the operator</text>
 
-                <rect class="d-node d-node--accent" x="0" y="244" width="340" height="110"/>
-                <text class="d-label" x="24" y="290">OK / NG panel</text>
-                <text class="d-tag" x="24" y="316">OK &#8212; counted and shown on the board</text>
-                <text class="d-tag" x="24" y="336">NG &#8212; logged, flagged to the operator</text>
+                    <path class="d-flow" d="M346 299 H374"/><path class="d-head" d="M384 299 l-10 -5.5 v11 z"/>
 
-                <path class="d-flow" d="M346 299 H374"/><path class="d-head" d="M384 299 l-10 -5.5 v11 z"/>
+                    <rect class="d-node" x="384" y="244" width="340" height="110"/>
+                    <text class="d-label" x="408" y="290">Shift board</text>
+                    <text class="d-value" x="408" y="316">hourly table, takt, UPH per hour</text>
+                    <text class="d-value" x="408" y="336">per-model output</text>
 
-                <rect class="d-node" x="384" y="244" width="340" height="110"/>
-                <text class="d-label" x="408" y="290">Shift board</text>
-                <text class="d-value" x="408" y="316">hourly table, takt, UPH per hour</text>
-                <text class="d-value" x="408" y="336">per-model output</text>
+                    <path class="d-flow" d="M730 299 H758"/><path class="d-head" d="M768 299 l-10 -5.5 v11 z"/>
 
-                <path class="d-flow" d="M730 299 H758"/><path class="d-head" d="M768 299 l-10 -5.5 v11 z"/>
+                    <rect class="d-node" x="768" y="244" width="340" height="110"/>
+                    <text class="d-label" x="792" y="290">Export</text>
+                    <text class="d-value" x="792" y="316">Excel, CSV</text>
+                    <text class="d-value" x="792" y="336">manager dashboard over the LAN</text>
 
-                <rect class="d-node" x="768" y="244" width="340" height="110"/>
-                <text class="d-label" x="792" y="290">Export</text>
-                <text class="d-value" x="792" y="316">Excel, CSV</text>
-                <text class="d-value" x="792" y="336">manager dashboard over the LAN</text>
+                    <text class="d-note" x="0" y="404">Stored in SQLite on the line PC. A duplicate or a wrong-model label stops at the panel and never reaches the pack.</text>
+                  </svg>
+              </div>
+              <div class="fig-svg fig-svg--v">
+    <svg viewBox="0 0 480 520" role="img" aria-labelledby="f3v">
+                    <title id="f3v">Workflow: scan the QR label on the back cover, check for duplicates, check the model, mark the unit OK or NG, update the shift board, then export or read the manager dashboard.</title>
+                    <rect class="d-node" x="0" y="0" width="480" height="64"/>
+                    <text class="d-label" x="16" y="28">Scan</text>
+                    <text class="d-value" x="16" y="50">QR label on the back cover</text>
 
-                <text class="d-note" x="0" y="404">Stored in SQLite on the line PC. A duplicate or a wrong-model label stops at the panel and never reaches the pack.</text>
-              </svg>
+                    <path class="d-flow" d="M240 66 V88"/><path class="d-head" d="M240 96 l-4.5 -8 h9 z"/>
+
+                    <rect class="d-node" x="0" y="96" width="480" height="64"/>
+                    <text class="d-label" x="16" y="124">Duplicate check</text>
+                    <text class="d-value" x="16" y="146">against every scan already logged</text>
+
+                    <path class="d-flow" d="M240 162 V184"/><path class="d-head" d="M240 192 l-4.5 -8 h9 z"/>
+
+                    <rect class="d-node" x="0" y="192" width="480" height="64"/>
+                    <text class="d-label" x="16" y="220">Wrong-model check</text>
+                    <text class="d-value" x="16" y="242">model code must match the line</text>
+
+                    <path class="d-flow" d="M240 258 V280"/><path class="d-head" d="M240 288 l-4.5 -8 h9 z"/>
+
+                    <rect class="d-node d-node--accent" x="0" y="288" width="230" height="64"/>
+                    <text class="d-label" x="16" y="316">OK</text>
+                    <text class="d-value" x="16" y="338">counted, feeds the table</text>
+
+                    <rect class="d-node" x="250" y="288" width="230" height="64"/>
+                    <text class="d-label" x="266" y="316">NG</text>
+                    <text class="d-value" x="266" y="338">logged and flagged</text>
+
+                    <path class="d-flow" d="M115 354 V376"/><path class="d-head" d="M115 384 l-4.5 -8 h9 z"/>
+
+                    <rect class="d-node" x="0" y="384" width="480" height="64"/>
+                    <text class="d-label" x="16" y="412">Shift board</text>
+                    <text class="d-value" x="16" y="434">hourly table, takt, UPH, per-model output</text>
+
+                    <path class="d-flow" d="M240 450 V472"/><path class="d-head" d="M240 480 l-4.5 -8 h9 z"/>
+
+                    <rect class="d-node" x="0" y="480" width="480" height="40"/>
+                    <text class="d-label" x="16" y="506">Export &#183; Excel, CSV</text>
+                  </svg>
+              </div>
             </div>
-
-            <div class="fig-svg fig-svg--v">
-              <svg viewBox="0 0 480 520" role="img" aria-labelledby="f3v">
-                <title id="f3v">Workflow: scan the QR label on the back cover, check for duplicates, check the model, mark the unit OK or NG, update the shift board, then export or read the manager dashboard.</title>
-                <rect class="d-node" x="0" y="0" width="480" height="64"/>
-                <text class="d-label" x="16" y="28">Scan</text>
-                <text class="d-value" x="16" y="50">QR label on the back cover</text>
-
-                <path class="d-flow" d="M240 66 V88"/><path class="d-head" d="M240 96 l-4.5 -8 h9 z"/>
-
-                <rect class="d-node" x="0" y="96" width="480" height="64"/>
-                <text class="d-label" x="16" y="124">Duplicate check</text>
-                <text class="d-value" x="16" y="146">against every scan already logged</text>
-
-                <path class="d-flow" d="M240 162 V184"/><path class="d-head" d="M240 192 l-4.5 -8 h9 z"/>
-
-                <rect class="d-node" x="0" y="192" width="480" height="64"/>
-                <text class="d-label" x="16" y="220">Wrong-model check</text>
-                <text class="d-value" x="16" y="242">model code must match the line</text>
-
-                <path class="d-flow" d="M240 258 V280"/><path class="d-head" d="M240 288 l-4.5 -8 h9 z"/>
-
-                <rect class="d-node d-node--accent" x="0" y="288" width="230" height="64"/>
-                <text class="d-label" x="16" y="316">OK</text>
-                <text class="d-value" x="16" y="338">counted, feeds the table</text>
-
-                <rect class="d-node" x="250" y="288" width="230" height="64"/>
-                <text class="d-label" x="266" y="316">NG</text>
-                <text class="d-value" x="266" y="338">logged and flagged</text>
-
-                <path class="d-flow" d="M115 354 V376"/><path class="d-head" d="M115 384 l-4.5 -8 h9 z"/>
-
-                <rect class="d-node" x="0" y="384" width="480" height="64"/>
-                <text class="d-label" x="16" y="412">Shift board</text>
-                <text class="d-value" x="16" y="434">hourly table, takt, UPH, per-model output</text>
-
-                <path class="d-flow" d="M240 450 V472"/><path class="d-head" d="M240 480 l-4.5 -8 h9 z"/>
-
-                <rect class="d-node" x="0" y="480" width="480" height="40"/>
-                <text class="d-label" x="16" y="506">Export &#183; Excel, CSV</text>
-              </svg>
-            </div>
-
             <figcaption>A diagram of the workflow, not a screenshot of the app. Every scan is one unit: the two checks decide whether it is counted, and the same data feeds the shift board, the export and the manager dashboard.</figcaption>
           </figure>
 
-          <div class="project-grid">
-            <div class="project-text">
+          <div class="proj-grid">
+            <div class="proj-text">
               <h4 class="micro">What it replaced</h4>
               <p>An Excel scan sheet that had grown so heavy it froze for 10&#8211;30 minutes at a time. The sheet held every scan ever recorded, because the duplicate check needed the whole history in front of it.</p>
 
@@ -441,8 +484,8 @@
               <p>Through the shift it shows takt time, output and UPH per hour, a per-model output box, and exports to Excel and CSV. A manager dashboard served over the factory LAN shows hourly counts, the last scan and whether the line is running or stopped. It stores its data in SQLite, installs nothing, and runs on the line PC.</p>
             </div>
 
-            <aside class="project-aside">
-              <dl class="specs specs--tight">
+            <aside class="proj-aside">
+              <dl class="specs">
                 <div><dt>Platform</dt><dd>Windows desktop, no installer</dd></div>
                 <div><dt>Stack</dt><dd>C# (WinForms, .NET), SQLite</dd></div>
                 <div><dt>Status</dt><dd>In daily use on the assembly line</dd></div>
@@ -456,52 +499,54 @@
   </section>
 
   <section class="section" id="education">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Education</h2>
-      </div>
-      <div class="section-body">
-        <article class="entry reveal">
-          <header class="entry-head">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">04</span>Education</p>
+        <h2 class="sec-title">Degree and coursework</h2>
+      </header>
+
+      <div class="sec-body">
+        <article class="degree reveal">
+          <div class="degree-main">
             <h3 class="entry-title">Bachelor&#8217;s degree in Mechatronics and Robotics Engineering</h3>
-            <p class="entry-when">2022</p>
-          </header>
-          <p class="entry-org">Egyptian Russian University<span class="sep">·</span>Cairo, Badr City</p>
-          <p class="entry-note">GPA 2.75</p>
+            <p class="entry-org">Egyptian Russian University<span class="sep">·</span>Cairo, Badr City</p>
+          </div>
+          <dl class="degree-meta">
+            <div><dt>Graduated</dt><dd>2022</dd></div>
+            <div><dt>GPA</dt><dd>2.75</dd></div>
+          </dl>
         </article>
 
-        <div class="coursework reveal">
-          <h4 class="micro">Coursework</h4>
-          <ul class="course-list">
-            <li>
-              <p class="course-title">Automation and Classic Control</p>
-              <p class="course-meta">Hassan Ali (HA Consulting Group)<span class="sep">·</span>2021</p>
-              <p class="course-detail">Classic Control, BLC Basic Programming, Electric Motor &amp; Drive Programming. 38 practical experiences.</p>
-            </li>
-            <li>
-              <p class="course-title">Distribution Diploma (3 months)</p>
-              <p class="course-meta">Eng Mohamed Emam<span class="sep">·</span>2023</p>
-              <p class="course-detail">AutoCAD, DIALux Evo, Ecodial, ETAP, EKTS.</p>
-            </li>
-            <li>
-              <p class="course-title">Microsoft Office</p>
-              <p class="course-meta">Online (Teracourses)<span class="sep">·</span>2020</p>
-              <p class="course-detail">Word, Excel, PowerPoint, Outlook.</p>
-            </li>
-          </ul>
-        </div>
+        <h4 class="micro micro--section reveal">Coursework</h4>
+        <ul class="course-list">
+          <li class="reveal">
+            <p class="course-title">Automation and Classic Control</p>
+            <p class="course-meta">Hassan Ali (HA Consulting Group)<span class="sep">·</span>2021</p>
+            <p class="course-detail">Classic Control, BLC Basic Programming, Electric Motor &amp; Drive Programming. 38 practical experiences.</p>
+          </li>
+          <li class="reveal">
+            <p class="course-title">Distribution Diploma (3 months)</p>
+            <p class="course-meta">Eng Mohamed Emam<span class="sep">·</span>2023</p>
+            <p class="course-detail">AutoCAD, DIALux Evo, Ecodial, ETAP, EKTS.</p>
+          </li>
+          <li class="reveal">
+            <p class="course-title">Microsoft Office</p>
+            <p class="course-meta">Online (Teracourses)<span class="sep">·</span>2020</p>
+            <p class="course-detail">Word, Excel, PowerPoint, Outlook.</p>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
   <section class="section" id="skills">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Skills</h2>
-      </div>
-      <div class="section-body">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">05</span>Skills</p>
+        <h2 class="sec-title">What I work with</h2>
+      </header>
+
+      <div class="sec-body">
         <div class="skills-grid">
           <div class="skills-group reveal">
             <h4 class="micro">Technical</h4>
@@ -515,12 +560,11 @@
             </ul>
           </div>
           <div class="skills-group reveal">
-            <h4 class="micro">Additional</h4>
+            <h4 class="micro">Design and development</h4>
             <ul class="tag-list">
               <li>Graphic design (Adobe Photoshop, Illustrator, After Effects)</li>
               <li>Android development (Java, C++, Dart, Flutter)</li>
             </ul>
-
             <h4 class="micro micro--spaced">Languages</h4>
             <dl class="lang-list">
               <div><dt>Arabic</dt><dd>Native</dd></div>
@@ -533,28 +577,20 @@
   </section>
 
   <section class="section section--contact" id="contact">
-    <div class="shell section-grid">
-      <div class="section-head">
-        <span class="section-num">06</span>
-        <h2 class="section-title">Contact</h2>
-      </div>
-      <div class="section-body">
+    <div class="shell">
+      <header class="sec-head reveal">
+        <p class="kicker"><span class="kicker-num">06</span>Contact</p>
+        <h2 class="sec-title">Get in touch</h2>
+      </header>
+
+      <div class="sec-body">
         <a class="contact-mail reveal" href="mailto:a7mdsamy1907@gmail.com">a7mdsamy1907@gmail.com</a>
-        <div class="contact-rows reveal">
-          <div class="contact-row">
-            <span class="contact-key">Phone</span>
-            <a href="tel:+201063083458">01063083458</a>
-          </div>
-          <div class="contact-row">
-            <span class="contact-key">LinkedIn</span>
-            <a href="https://www.linkedin.com/in/ahmed-samy-88bb1520b" rel="noopener">linkedin.com/in/ahmed-samy-88bb1520b</a>
-          </div>
-          <div class="contact-row">
-            <span class="contact-key">Location</span>
-            <span>Cairo, Egypt</span>
-          </div>
-        </div>
-        <a class="btn btn-ghost reveal" href="Ahmed-Samy-Mohamed-CV.pdf" download>Download CV<span class="btn-meta">PDF</span></a>
+        <dl class="contact-rows reveal">
+          <div><dt>Phone</dt><dd><a href="tel:+201063083458">01063083458</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ahmed-samy-88bb1520b" rel="noopener">linkedin.com/in/ahmed-samy-88bb1520b</a></dd></div>
+          <div><dt>Location</dt><dd>Cairo, Egypt</dd></div>
+        </dl>
+        <a class="btn btn-solid reveal" href="Ahmed-Samy-Mohamed-CV.pdf" download>Download CV<span class="btn-meta">PDF</span></a>
       </div>
     </div>
   </section>
