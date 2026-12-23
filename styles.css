@@ -345,6 +345,7 @@ img {
   color: inherit;
   cursor: pointer;
   place-items: center;
+  align-content: center;
   gap: 0.32rem;
 }
 
