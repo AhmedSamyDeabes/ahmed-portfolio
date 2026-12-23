@@ -1676,7 +1676,8 @@ body.is-loaded .hero-portrait {
 
   .nav-links {
     position: fixed;
-    inset: var(--nav-h) 0 auto;
+    inset: var(--nav-h) 0 0;
+    overflow-y: auto;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
