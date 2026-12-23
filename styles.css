@@ -1004,6 +1004,39 @@ body.is-loaded .hero-portrait {
   display: none;
 }
 
+.proj-grid--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Photo strip ------------------------------------------------------------ */
+
+.photo-strip {
+  display: grid;
+  /* columns follow the photos' own aspect ratios (3:4, 4:3, 3:4) so the
+     three of them land on one baseline with no cropping */
+  grid-template-columns: 0.75fr 1.3333fr 0.75fr;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+  align-items: start;
+}
+
+.photo-strip figure {
+  margin: 0;
+}
+
+.photo-strip .fig-shot {
+  border-color: var(--rule);
+}
+
+.photo-strip figcaption {
+  margin-top: 0.6rem;
+  padding: 0;
+  border-top: 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: none;
+}
+
 /* Diagram ink (shared by every SVG figure) ------------------------------- */
 
 .d-node {
@@ -1784,6 +1817,10 @@ body.is-loaded .hero-portrait {
 
   .fig--shot .fig-kind-text {
     display: none;
+  }
+
+  .photo-strip {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .glance-row {

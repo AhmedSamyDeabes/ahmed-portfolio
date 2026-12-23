@@ -168,7 +168,7 @@
               <li>Bottleneck elimination</li>
               <li>Line rebalancing</li>
             </ul>
-            <p class="proj-lede">Raising a welding line&#8217;s output by removing the assembly step that capped it, instead of adding people or running the machines harder.</p>
+            <p class="proj-lede">Raising the welding line&#8217;s UPH through bottleneck elimination, line rebalancing and packing reliability &#8212; no new machines, no extra operators.</p>
           </header>
 
           <dl class="glance">
@@ -262,18 +262,18 @@
 
           <div class="proj-grid">
             <div class="proj-text">
-              <h4 class="micro">How the line works</h4>
-              <p>The parts are molded on injection machines, packed and set aside as stock. Two of them are later welded together, the weld is tested for water leaks, and the welded pair is joined with a third part coming off another machine and packed again. That assembled unit, the dispenser, then goes to a separate assembly line in another area, where hoses, valves and clamps are added. Each stage runs on its own with stock in between, so the slowest one sets the output for all of them.</p>
+              <h4 class="micro">Current process &#8212; before improvement</h4>
+              <p>Welding output fed the dispenser line, and the welding line ran with four operators a shift: two on <b>Welding</b>, one on <b>Water Leakage Test</b>, one on <b>Assembly + Packing</b>. Welding ran day and night. Every unit was welded, tested, assembled and packed on that one line before it moved on.</p>
 
-              <h4 class="micro">The problem</h4>
-              <p>The step that joined the welded pair to the third part could not go faster than about 80&#8211;90 UPH, and it sat at the end of the welding line. Making welding or the leakage test faster could not raise the line&#8217;s output while that ceiling was still there. It had to be removed first.</p>
+              <h4 class="micro">The bottlenecks, in the order they had to be solved</h4>
+              <p>Welding takes 25 s a unit and the Water Leakage Test 90 s for every two, so the test was the original bottleneck. Behind it sat the assembly step at 37 s, which could not go past about 90 UPH &#8212; and while that ceiling stood, making the test faster changed nothing about the line&#8217;s output. The assembly ceiling had to come off first, then the test.</p>
             </div>
 
             <aside class="proj-aside">
               <dl class="specs">
                 <div><dt>Welding</dt><dd>25 s cycle time</dd></div>
-                <div><dt>Leakage test</dt><dd>90 s per 2 units</dd></div>
-                <div><dt>Assembly + packing</dt><dd>37 s, capped at about 80&#8211;90 UPH</dd></div>
+                <div><dt>Water Leakage Test</dt><dd>90 s per 2 units</dd></div>
+                <div><dt>Assembly + Packing</dt><dd>37 s, about 90 UPH ceiling</dd></div>
               </dl>
               <div class="outcomes">
                 <h4 class="micro">Result</h4>
@@ -296,8 +296,8 @@
               <div class="ladder">
                 <div class="lever lever--first">
                   <span class="lever-id">Lever 01</span>
-                  <span class="lever-name">The assembly ceiling goes first</span>
-                  <span class="lever-note">The join that capped the line at about 80&#8211;90 UPH moved online to the dispenser line. Nothing else could raise output while it stayed.</span>
+                  <span class="lever-name">Move welding assembly to the dispenser line</span>
+                  <span class="lever-note">The step that capped the line at about 90 UPH moved online to the dispenser line. Nothing else could raise output while it stayed.</span>
                 </div>
 
                 <div class="rung">
@@ -308,8 +308,8 @@
 
                 <div class="lever">
                   <span class="lever-id">Lever 02</span>
-                  <span class="lever-name">Grease out of the leakage test</span>
-                  <span class="lever-note">&asymp;10 s moved to the dispenser operator, about 13 s saved per cycle.</span>
+                  <span class="lever-name">Remove the grease process from the test</span>
+                  <span class="lever-note">10&#8211;13 s moved to the dispenser operator, about 13 s saved per cycle.</span>
                 </div>
 
                 <div class="rung">
@@ -332,7 +332,7 @@
 
                 <div class="lever lever--last">
                   <span class="lever-id">Lever 04</span>
-                  <span class="lever-name">Packing and handling reduced</span>
+                  <span class="lever-name">Packing and handling</span>
                   <span class="lever-note">Plate cleaning every 5&#8211;6 pieces instead of every piece, and one 1,500-piece cart per shift instead of 50-piece boxes.</span>
                 </div>
               </div>
@@ -341,25 +341,68 @@
           </figure>
 
           <div class="proj-changes">
-            <h4 class="micro">What changed, step by step</h4>
+            <h4 class="micro">The improvements, in the order they were made</h4>
             <ol class="changes">
               <li>
-                <span class="change-title">Assembly moved onto the dispenser line</span>
-                <span class="change-text">The whole assembly operation left the welding line and was performed online on the dispenser assembly line. The welding line now supplies two items, the welded pair and the third part as it comes off the machine, and no longer assembles or packs the finished unit. Day and night assembly operators were reallocated to the dispenser side.</span>
+                <span class="change-title">Improvement #1 &#8212; Move welding assembly to the dispenser</span>
+                <span class="change-text">Assembly left the welding line and is performed online on the dispenser line, with no separate packing step. The day and night assembly operators were reallocated to the dispenser side, which also gives continuous two-shift coverage there. The assembly bottleneck was removed from the welding line completely.</span>
               </li>
               <li>
-                <span class="change-title">Grease step taken out of the leakage test</span>
-                <span class="change-text">The grease operation, about 10 s, moved to the dispenser operator. It saved roughly 13 s per cycle and lifted output from 80 to 100 UPH.</span>
+                <span class="change-title">Improvement #2 &#8212; Remove the grease process from the test</span>
+                <span class="change-text">Greasing the welded part, 10&#8211;13 s, was part of the water leakage test. It moved to the dispenser operator, who now does assembly and grease together. About 13 s came out of every cycle and output went from 80 to 100 UPH.</span>
               </li>
               <li>
-                <span class="change-title">Leakage test valve fixed</span>
-                <span class="change-text">A failing valve forced operators into a manual Mode 2 recovery that repeated the lift, right and air-shower cycle, adding about 20 s per unit. Maintenance replaced the valve, Mode 2 was no longer required, and output went from 100 to 120 UPH.</span>
+                <span class="change-title">Improvement #3 &#8212; Fix the leakage test machine valve</span>
+                <span class="change-text">The machine&#8217;s standard cycle is lift 14 s, right 14 s, lift + right 14 s, air shower 6 s. When the valve failed the operator had to switch to Mode 2 by hand and repeat lift, right and air shower, adding about 20 s a unit. Maintenance identified and replaced the valve, Mode 2 was no longer required, and output went from 100 to 120 UPH.</span>
               </li>
               <li>
-                <span class="change-title">Packing and handling reduced</span>
-                <span class="change-text">Packing moved from 50-piece boxes handled by hand to one high-capacity cart of about 1,500 pieces that lasts a full 12-hour shift beside the line. Heating-plate cleaning moved from every piece to every 5&#8211;6 pieces, with a quality trial and approval confirming no product impact.</span>
+                <span class="change-title">Supporting improvements &#8212; packing and handling</span>
+                <span class="change-text">Heating-plate cleaning went from every piece to every 5&#8211;6 pieces, with a quality trial and approval confirming no product impact. Packing went from a 50-piece body-assembly box to upper and lower only on one high-capacity cart of about 1,500 pieces, which stays beside the line for the whole shift.</span>
               </li>
             </ol>
+
+            <figure class="fig fig--photos reveal">
+              <div class="fig-head">
+                <span>Fig. 03 &middot; packing and handling</span>
+                <span class="fig-kind">photos<span class="fig-pan"> &middot; swipe</span></span>
+              </div>
+              <div class="fig-body">
+                <div class="photo-strip">
+                  <figure>
+                    <a class="fig-shot" href="img/welding-box.webp" target="_blank" rel="noopener">
+                      <img src="img/welding-box.webp" width="760" height="1013"
+                           alt="An open grey box packed with tested units, stacked by hand."
+                           loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>Tested pieces waiting in the temporary box.</figcaption>
+                  </figure>
+                  <figure>
+                    <a class="fig-shot" href="img/welding-cart.webp" target="_blank" rel="noopener">
+                      <img src="img/welding-cart.webp" width="900" height="675"
+                           alt="A high-capacity cart with rows of assembled units stacked on its shelves."
+                           loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>Transferred to the high-capacity cart.</figcaption>
+                  </figure>
+                  <figure>
+                    <a class="fig-shot" href="img/welding-cart-full.webp" target="_blank" rel="noopener">
+                      <img src="img/welding-cart-full.webp" width="760" height="1013"
+                           alt="A tall metal cart loaded with parts, a check sheet clipped to its frame, standing beside the line."
+                           loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>One cart, about 1,500 pieces, stays beside the line for the whole shift.</figcaption>
+                  </figure>
+                </div>
+              </div>
+              <figcaption>The handling change, end to end: tested pieces leave the temporary box, go onto the high-capacity cart, and a single cart of about 1,500 pieces lasts a full shift beside the line instead of 50-piece boxes moved by hand.</figcaption>
+            </figure>
+          </div>
+
+          <div class="proj-grid proj-grid--single">
+            <div class="proj-text">
+              <h4 class="micro">Final layout &#8212; three operators</h4>
+              <p>On the welding line: <b>Op 1</b> welding, <b>Op 2</b> periodic wiping every 5&#8211;6 pieces plus cart packing, <b>Op 3</b> water leakage test. On the dispenser line, the reallocated operators run assembly and the grease process online, directly on the dispenser conveyor.</p>
+            </div>
           </div>
         </article>
 
@@ -382,7 +425,7 @@
 
           <figure class="fig reveal">
             <div class="fig-head">
-              <span>Fig. 03 &middot; scan → check → count → export</span>
+              <span>Fig. 04 &middot; scan → check → count → export</span>
               <span class="fig-kind">schematic</span>
             </div>
             <div class="fig-body">
@@ -477,7 +520,7 @@
 
           <figure class="fig fig--shot reveal">
             <div class="fig-head">
-              <span>Fig. 04 &middot; the app</span>
+              <span>Fig. 05 &middot; the app</span>
               <span class="fig-kind"><span class="fig-kind-text">screenshot</span> <span class="fig-pan">swipe to pan</span></span>
             </div>
             <div class="fig-body">
@@ -510,7 +553,7 @@
 
           <figure class="fig fig--line reveal">
             <div class="fig-head">
-              <span>Fig. 05 &middot; on the line</span>
+              <span>Fig. 06 &middot; on the line</span>
               <span class="fig-kind">photo</span>
             </div>
             <div class="fig-body">
